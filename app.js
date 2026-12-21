@@ -294,7 +294,7 @@ async function main() {
       { name: "US", color: "var(--series-2)", points: d.fed },
       { name: "Eurozone", color: "var(--series-3)", points: d.ecb },
     ],
-    source: "Bank of England; US Federal Reserve via FRED; European Central Bank",
+    source: ["Bank of England", d.fed?.length && "US Federal Reserve via FRED", d.ecb?.length && "European Central Bank"].filter(Boolean).join("; "),
   });
   fxChart($("#fx-chart"), d.boe);
 }
