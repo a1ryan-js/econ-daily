@@ -10,7 +10,7 @@
 import { readFile, writeFile } from "node:fs/promises";
 
 const OUT = new URL("../data/news.json", import.meta.url);
-const UA = "EconDailyBot/1.0 (+https://github.com/; daily news digest)";
+const UA = "Mozilla/5.0 (compatible; EconDaily/1.0; daily news digest)";
 const PER_SECTION = 6;
 
 // ---------------------------------------------------------------- sources
@@ -28,6 +28,13 @@ const UK_WORDS = [
   "uk", "britain", "british", "england", "scotland", "wales", "northern ireland", "london",
   "bank of england", "chancellor", "reeves", "starmer", "downing street", "hmrc", "ons",
   "pound", "sterling", "ftse", "nhs", "ofgem", "budget", "treasury", "gilts", "uk's",
+];
+const WORLD_WORDS = [
+  "us", "america", "american", "trump", "washington", "wall street", "china", "chinese", "beijing",
+  "europe", "european", "eu", "eurozone", "germany", "german", "france", "french", "italy", "spain",
+  "japan", "japanese", "india", "indian", "canada", "canadian", "australia", "australian", "russia",
+  "ukraine", "brazil", "mexico", "africa", "middle east", "saudi", "opec", "global", "world", "imf",
+  "federal reserve", "ecb", "serbia", "korea", "taiwan", "argentina", "turkey", "israel", "iran",
 ];
 const ECON_WORDS = [
   "economy", "economic", "inflation", "prices", "interest rate", "rates", "bank rate", "gdp",
@@ -60,7 +67,7 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 async function get(url, tries = 3) {
   for (let i = 0; i < tries; i++) {
     try {
-      const res = await fetch(url, { headers: { "User-Agent": UA, Accept: "*/*" }, signal: AbortSignal.timeout(20000) });
+      const res = await fetch(url, { headers: { "User-Agent": UA, Accept: "*/*" }, signal: AbortSignal.timeout(60000) });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       return await res.text();
     } catch (err) {
@@ -112,7 +119,14 @@ function parseRss(xml, feed) {
   });
 }
 
-const count = (text, words) => words.reduce((n, w) => n + (` ${text} `.includes(w.startsWith(" ") ? w : ` ${w}`) ? 1 : 0), 0);
+// Whole-word matching, so "uk" doesn't match "Ukraine".
+const wordRe = new Map();
+const count = (text, words) =>
+  words.reduce((n, w) => {
+    const k = w.trim();
+    if (!wordRe.has(k)) wordRe.set(k, new RegExp(`(^|[^a-z])${k.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}([^a-z]|$)`));
+    return n + (wordRe.get(k).test(text) ? 1 : 0);
+  }, 0);
 const norm = (s) => ` ${s.toLowerCase().replace(/[^a-z0-9£$%&' ]+/g, " ")} `;
 
 function topicOf(text) {
@@ -153,15 +167,24 @@ async function collectStories() {
     seen.add(s.link);
     const text = norm(`${s.title} ${s.summary}`);
     const econ = count(text, ECON_WORDS);
-    if (s.needsEcon && econ < 1) continue;
+    // General news feeds need a clearly economic story, not a passing mention.
+    if (s.needsEcon && econ < 2) continue;
     if (econ < 1 && s.source === "BBC News") continue;
+    // Bank of England market notices (gilt auctions etc.) aren't news for most readers.
+    if (s.source === "Bank of England" && /treasury stock|gilt|auction|consultation|notice|statistical release|data release|working paper|speech by/i.test(s.title)) continue;
     // Skip live pages, videos and quizzes: they don't make good summaries.
     if (/\/(live|av|videos?)\//.test(s.link) || /quiz|watch:/i.test(s.title)) continue;
 
     const ageH = (now - Date.parse(s.published)) / 36e5;
     if (ageH > 24 * 7) continue;
     const uk = count(text, UK_WORDS);
-    const region = s.feedRegion === "auto" ? (uk > 0 ? "uk" : "world") : s.feedRegion === "world" && uk >= 2 ? "uk" : s.feedRegion;
+    const abroad = count(text, WORLD_WORDS);
+    // BBC Business is mostly UK news: call it UK unless it's clearly about somewhere else.
+    const region =
+      s.feedRegion === "auto" ? (uk >= abroad ? "uk" : "world")
+      : s.feedRegion === "world" && uk >= 2 && uk > abroad ? "uk"
+      : s.feedRegion === "uk" && abroad > uk + 1 ? "world"
+      : s.feedRegion;
     const score = econ * 2 + (s.image ? 2 : 0) + (s.source === "Bank of England" ? 3 : 0) - Math.min(ageH, 72) / 6;
     scored.push({ ...s, region, topic: topicOf(text), score, ageH });
   }
@@ -294,7 +317,7 @@ async function fedRate() {
 
 // European Central Bank deposit rate.
 async function ecbRate() {
-  const csv = await get("https://data-api.ecb.europa.eu/service/data/FM/D.U2.EUR.4F.KR.DFR.LEV?format=csvdata&startPeriod=2021-01-01");
+  const csv = await get("https://data-api.ecb.europa.eu/service/data/FM/D.U2.EUR.4F.KR.DFR.LEV?format=csvdata&detail=dataonly&startPeriod=2021-01-01");
   const lines = csv.trim().split(/\r?\n/);
   const head = lines[0].split(",");
   const di = head.indexOf("TIME_PERIOD"), vi = head.indexOf("OBS_VALUE");
@@ -302,7 +325,8 @@ async function ecbRate() {
 }
 
 async function collectData(previous) {
-  const data = { ...(previous?.data || {}) };
+  // Keep yesterday's figures if a source is down, but never carry over sample data.
+  const data = previous && !previous.sample ? { ...(previous.data || {}) } : {};
   const errors = [];
   const attempt = async (name, fn) => {
     try { data[name] = await fn(); } catch (e) { errors.push(`${name}: ${e.message}`); }
