@@ -1,0 +1,14 @@
+{
+  "name": "econ-daily",
+  "private": true,
+  "type": "module",
+  "description": "A daily, jargon-free round-up of UK and world economic news.",
+  "scripts": {
+    "update": "node scripts/update.mjs",
+    "serve": "npx --yes http-server -p 8080 -c-1 ."
+  },
+  "optionalDependencies": {
+    "@anthropic-ai/sdk": "*"
+  },
+  "engines": { "node": ">=20" }
+}

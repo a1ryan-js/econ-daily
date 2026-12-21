@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Economy, Explained: today's money news in plain English</title>
+  <meta name="description" content="The day's main economic headlines from the UK and around the world, explained simply, with charts and diagrams. Updated every morning." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>£</text></svg>" />
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow" id="today">Today</p>
+      <h1>Economy, <em>Explained</em></h1>
+      <p class="lede">The day's biggest money stories from the UK and around the world, in plain English. No jargon, just what happened and why it matters to you.</p>
+      <nav class="jump" aria-label="Sections">
+        <a href="#uk" class="pill pill-uk">UK news</a>
+        <a href="#world" class="pill pill-world">World news</a>
+        <a href="#glossary" class="pill pill-ghost">Jargon buster</a>
+      </nav>
+      <p class="updated" id="updated"></p>
+    </div>
+    <svg class="hero-art" viewBox="0 0 600 300" aria-hidden="true">
+      <defs>
+        <linearGradient id="hg" x1="0" x2="1"><stop offset="0" stop-color="#ffd166" /><stop offset="1" stop-color="#ef476f" /></linearGradient>
+      </defs>
+      <path d="M0 240 C80 200 120 230 180 180 S300 120 360 150 S480 60 600 40" fill="none" stroke="url(#hg)" stroke-width="6" stroke-linecap="round" />
+      <path d="M0 270 C90 250 160 260 240 220 S400 200 600 140" fill="none" stroke="#118ab2" stroke-width="4" stroke-linecap="round" opacity=".7" />
+      <g fill="#fff" opacity=".9"><circle cx="180" cy="180" r="7" /><circle cx="360" cy="150" r="7" /><circle cx="600" cy="40" r="7" /></g>
+    </svg>
+  </header>
+
+  <main>
+    <section class="numbers" aria-label="Key numbers today">
+      <div class="wrap">
+        <h2 class="section-kicker">Today's key numbers</h2>
+        <div class="tiles" id="tiles"></div>
+      </div>
+    </section>
+
+    <section id="uk" class="news-section uk">
+      <div class="wrap">
+        <header class="section-head">
+          <span class="badge">United Kingdom</span>
+          <h2>What's happening in the UK</h2>
+          <p>Stories about prices, jobs, interest rates and government money that affect people living in Britain.</p>
+        </header>
+        <div class="stories" id="uk-stories"></div>
+
+        <div class="explain-grid">
+          <figure class="card chart-card" id="uk-chart"></figure>
+          <figure class="card diagram-card">
+            <figcaption>
+              <h3>How interest rates reach your wallet</h3>
+              <p>The Bank of England sets one main interest rate, called <strong>Bank Rate</strong>. Here's how that one number spreads through the economy.</p>
+            </figcaption>
+            <ol class="flow">
+              <li><span class="flow-icon">🏦</span><span><strong>Bank of England</strong> raises or cuts Bank Rate</span></li>
+              <li><span class="flow-icon">💳</span><span><strong>High-street banks</strong> change mortgage, loan and savings rates</span></li>
+              <li><span class="flow-icon">🛒</span><span><strong>People and businesses</strong> borrow and spend less (or more)</span></li>
+              <li><span class="flow-icon">🏷️</span><span><strong>Prices</strong> rise more slowly (or more quickly)</span></li>
+            </ol>
+            <p class="note">Higher rates: borrowing costs more, saving pays more, and price rises usually slow down. Lower rates do the opposite. The full effect can take 1–2 years.</p>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="world" class="news-section world">
+      <div class="wrap">
+        <header class="section-head">
+          <span class="badge">Around the world</span>
+          <h2>What's happening globally</h2>
+          <p>Big stories from other countries. What happens abroad often ends up affecting prices and jobs here too.</p>
+        </header>
+        <div class="stories" id="world-stories"></div>
+
+        <div class="explain-grid">
+          <figure class="card chart-card" id="world-chart"></figure>
+          <figure class="card chart-card" id="fx-chart"></figure>
+        </div>
+        <figure class="card diagram-card wide">
+          <figcaption>
+            <h3>How world events reach your shopping basket</h3>
+            <p>The UK buys a lot from abroad, so problems far away can show up in the price of everyday things.</p>
+          </figcaption>
+          <svg class="chain" viewBox="0 0 900 170" role="img" aria-label="Diagram: a world event raises energy and shipping costs, which raises costs for UK firms, which raises shop prices.">
+            <defs>
+              <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="currentColor" /></marker>
+            </defs>
+            <g class="chain-box"><rect x="10" y="40" width="180" height="90" rx="16" /><text x="100" y="78">🌍 World event</text><text x="100" y="102" class="sub">war, drought, trade row</text></g>
+            <g class="chain-box"><rect x="245" y="40" width="180" height="90" rx="16" /><text x="335" y="78">⛽ Costs jump</text><text x="335" y="102" class="sub">oil, gas, shipping, food</text></g>
+            <g class="chain-box"><rect x="480" y="40" width="180" height="90" rx="16" /><text x="570" y="78">🏭 UK firms pay more</text><text x="570" y="102" class="sub">to make and move goods</text></g>
+            <g class="chain-box hot"><rect x="715" y="40" width="175" height="90" rx="16" /><text x="802" y="78">🧾 Shop prices rise</text><text x="802" y="102" class="sub">that's inflation</text></g>
+            <g class="chain-arrows" stroke="currentColor" stroke-width="3" marker-end="url(#arrow)"><line x1="195" y1="85" x2="238" y2="85" /><line x1="430" y1="85" x2="473" y2="85" /><line x1="665" y1="85" x2="708" y2="85" /></g>
+          </svg>
+        </figure>
+      </div>
+    </section>
+
+    <section id="glossary" class="glossary">
+      <div class="wrap">
+        <header class="section-head">
+          <span class="badge">Jargon buster</span>
+          <h2>The words you'll hear, explained</h2>
+          <p>Spot a <span class="term-demo">dotted word</span> in a story? Tap it for a quick explanation.</p>
+        </header>
+        <dl class="gloss-grid" id="gloss"></dl>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <p><strong>Where this comes from.</strong> Headlines are gathered every morning from <a href="https://www.bbc.co.uk/news/business">BBC News</a>, the <a href="https://www.ft.com">Financial Times</a> and the <a href="https://www.bankofengland.co.uk/news">Bank of England</a>. Every story links to the original article. Figures come from the Bank of England, the Office for National Statistics, the US Federal Reserve (via FRED) and the European Central Bank.</p>
+      <p id="method"></p>
+      <p class="small">This site is an independent summary and is not affiliated with any of these organisations. It is not financial advice.</p>
+    </div>
+  </footer>
+
+  <div class="tip" id="tip" role="tooltip" hidden></div>
+  <script src="app.js" type="module"></script>
+</body>
+</html>
