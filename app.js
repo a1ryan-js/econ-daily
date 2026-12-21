@@ -288,7 +288,7 @@ async function main() {
   });
   lineChart($("#world-chart"), {
     title: "Interest rates around the world",
-    sub: "Main interest rates set by central banks in the UK, the US and the eurozone. They often move together.",
+    sub: "Main interest rates set by central banks in the UK and other big economies. They often move together.",
     series: [
       { name: "UK", color: "var(--series-1)", points: d.boe?.bankRate },
       { name: "US", color: "var(--series-2)", points: d.fed },
