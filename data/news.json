@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T13:55:29.789Z",
+ "updated": "2026-12-23T13:39:43.350Z",
  "plainEnglish": false,
  "uk": [
   {
@@ -14,59 +14,59 @@
    "published": "2026-12-22T09:09:45.000Z"
   },
   {
-   "headline": "UK government borrows less than expected in November",
-   "originalHeadline": "UK government borrows less than expected in November",
-   "summary": "Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.",
-   "why": "A growing economy usually means more jobs and higher pay; a shrinking one, the opposite.",
-   "topic": "growth",
-   "source": "BBC News",
-   "link": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/c3d5/live/ffde8720-fdce-11f1-9d23-63936650c656.png",
-   "published": "2026-12-22T10:32:49.000Z"
+   "headline": "Bank of England to raise rates in February and then pause in a central scenario",
+   "originalHeadline": "Bank of England to raise rates in February and then pause in a central scenario",
+   "summary": "Read the BoE’s December forecast from the FT’s Monetary Policy Radar team",
+   "why": "Interest rates decide how much it costs to borrow (mortgages, loans, credit cards) and how much savers earn.",
+   "topic": "rates",
+   "source": "Financial Times",
+   "link": "https://www.ft.com/content/18c39e5f-577e-4636-b65a-4c583ba0436a",
+   "image": null,
+   "published": "2026-12-23T05:30:02.000Z"
   },
   {
-   "headline": "How much money does the UK government borrow, and why does it matter?",
-   "originalHeadline": "How much money does the UK government borrow, and why does it matter?",
-   "summary": "The UK government borrows to fund day-to-day spending as well as long-term infrastructure projects.",
-   "why": "Government tax and spending choices change what you pay and the public services you get.",
-   "topic": "tax",
+   "headline": "Why TV prices are beating inflation",
+   "originalHeadline": "Why TV prices are beating inflation",
+   "summary": "When most things are getting more expensive, televisions have become better value. Why is that?",
+   "why": "When prices rise faster than pay, the money in your pocket buys less.",
+   "topic": "prices",
    "source": "BBC News",
-   "link": "https://www.bbc.co.uk/news/articles/c4g2rky498wo",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/b9a1/live/6973b210-3485-11f0-8947-7d6241f9fce9.jpg",
-   "published": "2026-12-22T09:47:37.000Z"
+   "link": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/0b75/live/2fda7430-f22a-11f1-a094-5fdc692f3e33.jpg",
+   "published": "2026-12-23T00:01:37.000Z"
   },
   {
-   "headline": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
-   "originalHeadline": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
-   "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix.",
-   "why": "Government tax and spending choices change what you pay and the public services you get.",
-   "topic": "tax",
+   "headline": "Share Energy set to increase electricity prices by 21%",
+   "originalHeadline": "Share Energy set to increase electricity prices by 21%",
+   "summary": "The supplier says it can no longer \"absorb\" an increase to the wholesale cost of electricity.",
+   "why": "Energy costs feed into household bills and the price of almost everything else.",
+   "topic": "energy",
    "source": "BBC News",
-   "link": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/c9f0/live/1f4ba820-fd7c-11f1-bba7-8df62552dfa9.jpg",
-   "published": "2026-12-21T20:46:23.000Z"
+   "link": "https://www.bbc.co.uk/news/articles/cxm224ey379lo",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/559d/live/90da4090-fe4f-11f1-83aa-1be806eb3ef7.jpg",
+   "published": "2026-12-22T21:37:36.000Z"
+  },
+  {
+   "headline": "Cost of living squeeze hitting foodbank donations",
+   "originalHeadline": "Cost of living squeeze hitting foodbank donations",
+   "summary": "Foodbank bosses in Worthing and Uckfield say they have seen fewer donations and higher demand.",
+   "why": "When prices rise faster than pay, the money in your pocket buys less.",
+   "topic": "prices",
+   "source": "BBC News",
+   "link": "https://www.bbc.co.uk/news/articles/c6x2257dvnl8o",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/4fe7/live/59fd1ac0-fe04-11f1-8035-77e944f4cbcf.jpg",
+   "published": "2026-12-23T06:09:08.000Z"
   },
   {
    "headline": "Northern Ireland nears budget deal after stand-off with London",
    "originalHeadline": "Northern Ireland nears budget deal after stand-off with London",
-   "summary": "Finance minister urges executive parties to back offer of £1.5bn over three years, plus commitment to renegotiation on long-term funding",
+   "summary": "UK government says all four Stormont executive parties back offer of £1.5bn over three years",
    "why": "Government tax and spending choices change what you pay and the public services you get.",
    "topic": "tax",
    "source": "Financial Times",
    "link": "https://www.ft.com/content/49e6962e-3fe0-4744-ab06-924bca5e447d",
    "image": null,
-   "published": "2026-12-22T12:04:58.000Z"
-  },
-  {
-   "headline": "HMRC reprimanded for data breach affecting 8.5mn people",
-   "originalHeadline": "HMRC reprimanded for data breach affecting 8.5mn people",
-   "summary": "Reform UK accuses tax authority of cover-up despite data regulator concluding there was no duty to inform individuals",
-   "why": "Government tax and spending choices change what you pay and the public services you get.",
-   "topic": "tax",
-   "source": "Financial Times",
-   "link": "https://www.ft.com/content/4e1eb392-f647-40f2-bf91-380910eba245",
-   "image": null,
-   "published": "2026-12-22T09:37:08.000Z"
+   "published": "2026-12-22T21:50:27.000Z"
   }
  ],
  "world": [
@@ -79,18 +79,29 @@
    "source": "Financial Times",
    "link": "https://www.ft.com/content/48c52399-8d00-40d8-a6a9-28c56d3ad602",
    "image": null,
-   "published": "2026-12-22T05:00:14.000Z"
+   "published": "2026-12-22T16:20:50.000Z"
   },
   {
-   "headline": "Has Australia’s economic luck finally run out?",
-   "originalHeadline": "Has Australia’s economic luck finally run out?",
-   "summary": "Inflation, rising interest rates, plunging house prices and low productivity paint a grim picture for 2027",
-   "why": "When prices rise faster than pay, the money in your pocket buys less.",
-   "topic": "prices",
+   "headline": "Why new US chip controls will be all but impossible to enforce",
+   "originalHeadline": "Why new US chip controls will be all but impossible to enforce",
+   "summary": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
+   "why": "What happens to big companies affects jobs, prices and pensions.",
+   "topic": "business",
+   "source": "BBC News",
+   "link": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/d9c8/live/5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg",
+   "published": "2026-12-23T09:57:01.000Z"
+  },
+  {
+   "headline": "Fed to deliver more tightening in first half of 2027",
+   "originalHeadline": "Fed to deliver more tightening in first half of 2027",
+   "summary": "Read the Monetary Policy Radar team’s December scenario for the Federal Reserve",
+   "why": "Interest rates decide how much it costs to borrow (mortgages, loans, credit cards) and how much savers earn.",
+   "topic": "rates",
    "source": "Financial Times",
-   "link": "https://www.ft.com/content/e3e83639-086c-47c1-97d6-02b31f2eb291",
+   "link": "https://www.ft.com/content/3ec697e2-95c8-4016-a637-7d7dc902af47",
    "image": null,
-   "published": "2026-12-21T00:40:10.000Z"
+   "published": "2026-12-22T16:30:01.000Z"
   },
   {
    "headline": "When markets complicate life for policymakers",
@@ -104,37 +115,26 @@
    "published": "2026-12-22T12:30:02.000Z"
   },
   {
-   "headline": "ECB likely to raise rates again at start of the de Cos era",
-   "originalHeadline": "ECB likely to raise rates again at start of the de Cos era",
-   "summary": "Read the December scenario by the FT’s Monetary Policy Radar team",
-   "why": "Interest rates decide how much it costs to borrow (mortgages, loans, credit cards) and how much savers earn.",
-   "topic": "rates",
+   "headline": "Chip stocks fall on US export curbs",
+   "originalHeadline": "Chip stocks fall on US export curbs",
+   "summary": "Legislation passed on Monday threatens to reignite trade tensions between Washington and Beijing",
+   "why": "Trade rules affect the price and availability of things we buy from abroad.",
+   "topic": "trade",
    "source": "Financial Times",
-   "link": "https://www.ft.com/content/161a76ab-fa05-40d6-9e14-1113f9bdc4e5",
+   "link": "https://www.ft.com/content/e067585f-172f-41df-9175-4821b3e83215",
    "image": null,
-   "published": "2026-12-22T05:30:03.000Z"
+   "published": "2026-12-22T22:22:26.000Z"
   },
   {
-   "headline": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
-   "originalHeadline": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
-   "summary": "With the gift from CEO Elon Musk and his rocket company, some $13 billion has now been deposited into special accounts for children under the age of 18.",
-   "why": "Stock and bond markets affect pensions, savings and the cost of government borrowing.",
-   "topic": "markets",
+   "headline": "China and EU criticise US move to restrict AI chip exports",
+   "originalHeadline": "China and EU criticise US move to restrict AI chip exports",
+   "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
+   "why": "Trade rules affect the price and availability of things we buy from abroad.",
+   "topic": "trade",
    "source": "BBC News",
-   "link": "https://www.bbc.co.uk/news/articles/crlyy43184q7o",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/8b66/live/6d386180-fddc-11f1-b462-6bbda1ac84cb.jpg",
-   "published": "2026-12-22T03:30:59.000Z"
-  },
-  {
-   "headline": "'Dunesday' helps smash US box office record with $465m weekend",
-   "originalHeadline": "'Dunesday' helps smash US box office record with $465m weekend",
-   "summary": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.",
-   "why": "What happens to big companies affects jobs, prices and pensions.",
-   "topic": "business",
-   "source": "BBC News",
-   "link": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/d9bf/live/a3c98520-fcb1-11f1-be28-a1b0fc90eb15.jpg",
-   "published": "2026-12-20T20:05:13.000Z"
+   "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
+   "published": "2026-12-22T14:38:28.000Z"
   }
  ],
  "data": {
@@ -716,7 +716,7 @@
     ],
     [
      "2026-12",
-     1.2777
+     1.2793
     ]
    ],
    "eur": [
@@ -1006,7 +1006,7 @@
     ],
     [
      "2026-12",
-     1.193
+     1.195
     ]
    ],
    "jpy": [
@@ -1296,7 +1296,7 @@
     ],
     [
      "2026-12",
-     206.6105
+     206.7477
     ]
    ]
   },
@@ -1873,7 +1873,7 @@
    ],
    [
     "2026-12",
-    2.5
+    2.75
    ]
   ],
   "fed": [
