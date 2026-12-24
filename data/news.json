@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T13:39:43.350Z",
+ "updated": "2026-12-24T13:45:11.928Z",
  "plainEnglish": false,
  "uk": [
   {
@@ -14,6 +14,39 @@
    "published": "2026-12-22T09:09:45.000Z"
   },
   {
+   "headline": "Minutes of the Meeting of the Court of Directors held on 22 October 2026",
+   "originalHeadline": "Minutes of the Meeting of the Court of Directors held on 22 October 2026",
+   "summary": "The Bank's Court of Directors acts as a unitary board, setting the organisation's strategy and budget and taking key decisions on resourcing and appointments. Required to meet a minimum seven times per year, it has five executive members from the Bank and up to nine non-executive members.",
+   "why": "Government tax and spending choices change what you pay and the public services you get.",
+   "topic": "tax",
+   "source": "Bank of England",
+   "link": "https://www.bankofengland.co.uk/minutes/2026/december/court-minutes-22-october-2026",
+   "image": null,
+   "published": "2026-12-23T14:00:00.000Z"
+  },
+  {
+   "headline": "Record numbers juggling two jobs, university says",
+   "originalHeadline": "Record numbers juggling two jobs, university says",
+   "summary": "Research suggests more people than ever are taking on two jobs to sustain reasonable living costs.",
+   "why": "Jobs and pay are the biggest driver of how well-off households feel.",
+   "topic": "jobs",
+   "source": "BBC News",
+   "link": "https://www.bbc.co.uk/news/articles/c9gkk75zevkko",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/6d60/live/b98b1780-fecc-11f1-83aa-1be806eb3ef7.jpg",
+   "published": "2026-12-24T06:22:37.000Z"
+  },
+  {
+   "headline": "UK imports of prefabricated Chinese steel more than doubled in 2026",
+   "originalHeadline": "UK imports of prefabricated Chinese steel more than doubled in 2026",
+   "summary": "Influx of cheap products poses existential threat to domestic industry despite introduction of trade defences",
+   "why": "Trade rules affect the price and availability of things we buy from abroad.",
+   "topic": "trade",
+   "source": "Financial Times",
+   "link": "https://www.ft.com/content/3e01818c-77a3-499f-b30b-a23d62842be0",
+   "image": null,
+   "published": "2026-12-24T05:00:27.000Z"
+  },
+  {
    "headline": "Bank of England to raise rates in February and then pause in a central scenario",
    "originalHeadline": "Bank of England to raise rates in February and then pause in a central scenario",
    "summary": "Read the BoE’s December forecast from the FT’s Monetary Policy Radar team",
@@ -25,51 +58,29 @@
    "published": "2026-12-23T05:30:02.000Z"
   },
   {
-   "headline": "Why TV prices are beating inflation",
-   "originalHeadline": "Why TV prices are beating inflation",
-   "summary": "When most things are getting more expensive, televisions have become better value. Why is that?",
-   "why": "When prices rise faster than pay, the money in your pocket buys less.",
-   "topic": "prices",
-   "source": "BBC News",
-   "link": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/0b75/live/2fda7430-f22a-11f1-a094-5fdc692f3e33.jpg",
-   "published": "2026-12-23T00:01:37.000Z"
-  },
-  {
-   "headline": "Share Energy set to increase electricity prices by 21%",
-   "originalHeadline": "Share Energy set to increase electricity prices by 21%",
-   "summary": "The supplier says it can no longer \"absorb\" an increase to the wholesale cost of electricity.",
-   "why": "Energy costs feed into household bills and the price of almost everything else.",
-   "topic": "energy",
-   "source": "BBC News",
-   "link": "https://www.bbc.co.uk/news/articles/cxm224ey379lo",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/559d/live/90da4090-fe4f-11f1-83aa-1be806eb3ef7.jpg",
-   "published": "2026-12-22T21:37:36.000Z"
-  },
-  {
-   "headline": "Cost of living squeeze hitting foodbank donations",
-   "originalHeadline": "Cost of living squeeze hitting foodbank donations",
-   "summary": "Foodbank bosses in Worthing and Uckfield say they have seen fewer donations and higher demand.",
-   "why": "When prices rise faster than pay, the money in your pocket buys less.",
-   "topic": "prices",
-   "source": "BBC News",
-   "link": "https://www.bbc.co.uk/news/articles/c6x2257dvnl8o",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/4fe7/live/59fd1ac0-fe04-11f1-8035-77e944f4cbcf.jpg",
-   "published": "2026-12-23T06:09:08.000Z"
-  },
-  {
-   "headline": "Northern Ireland nears budget deal after stand-off with London",
-   "originalHeadline": "Northern Ireland nears budget deal after stand-off with London",
-   "summary": "UK government says all four Stormont executive parties back offer of £1.5bn over three years",
-   "why": "Government tax and spending choices change what you pay and the public services you get.",
-   "topic": "tax",
+   "headline": "Scottish salmon farms paid too little rent for the seabed, say experts",
+   "originalHeadline": "Scottish salmon farms paid too little rent for the seabed, say experts",
+   "summary": "Crown Estate Scotland collected just £12.5mn in rents from the aquaculture industry in the year to March 2025",
+   "why": "Housing is most people's biggest monthly cost.",
+   "topic": "housing",
    "source": "Financial Times",
-   "link": "https://www.ft.com/content/49e6962e-3fe0-4744-ab06-924bca5e447d",
+   "link": "https://www.ft.com/content/070050c7-27e8-45e6-8ad6-b6c83a28df27",
    "image": null,
-   "published": "2026-12-22T21:50:27.000Z"
+   "published": "2026-12-24T05:00:18.000Z"
   }
  ],
  "world": [
+  {
+   "headline": "China’s export curbs on mini jet engines punish Ukraine’s war effort",
+   "originalHeadline": "China’s export curbs on mini jet engines punish Ukraine’s war effort",
+   "summary": "Kyiv officials and defence manufacturers say Chinese trade regime is harder on Ukraine than on Russian companies",
+   "why": "Trade rules affect the price and availability of things we buy from abroad.",
+   "topic": "trade",
+   "source": "Financial Times",
+   "link": "https://www.ft.com/content/54a70def-fd70-4950-bea6-4cfa0bd42def",
+   "image": null,
+   "published": "2026-12-24T05:00:09.000Z"
+  },
   {
    "headline": "Euro set for biggest yearly drop in more than a decade",
    "originalHeadline": "Euro set for biggest yearly drop in more than a decade",
@@ -82,6 +93,28 @@
    "published": "2026-12-22T16:20:50.000Z"
   },
   {
+   "headline": "US and China agree 6-month extension to trade truce",
+   "originalHeadline": "US and China agree 6-month extension to trade truce",
+   "summary": "Treasury secretary Scott Bessent says two nations agree to move Busan Agreement expiration to July",
+   "why": "Government tax and spending choices change what you pay and the public services you get.",
+   "topic": "tax",
+   "source": "Financial Times",
+   "link": "https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5",
+   "image": null,
+   "published": "2026-12-24T05:28:15.000Z"
+  },
+  {
+   "headline": "Hark! The Markangel Carney sings",
+   "originalHeadline": "Hark! The Markangel Carney sings",
+   "summary": "A global trade nativity story with three wise men and a Starlink in the east",
+   "why": "Trade rules affect the price and availability of things we buy from abroad.",
+   "topic": "trade",
+   "source": "Financial Times",
+   "link": "https://www.ft.com/content/fd7ce2be-d82f-4cf4-8257-104afb831021",
+   "image": null,
+   "published": "2026-12-24T05:00:17.000Z"
+  },
+  {
    "headline": "Why new US chip controls will be all but impossible to enforce",
    "originalHeadline": "Why new US chip controls will be all but impossible to enforce",
    "summary": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
@@ -91,39 +124,6 @@
    "link": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/d9c8/live/5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg",
    "published": "2026-12-23T09:57:01.000Z"
-  },
-  {
-   "headline": "Fed to deliver more tightening in first half of 2027",
-   "originalHeadline": "Fed to deliver more tightening in first half of 2027",
-   "summary": "Read the Monetary Policy Radar team’s December scenario for the Federal Reserve",
-   "why": "Interest rates decide how much it costs to borrow (mortgages, loans, credit cards) and how much savers earn.",
-   "topic": "rates",
-   "source": "Financial Times",
-   "link": "https://www.ft.com/content/3ec697e2-95c8-4016-a637-7d7dc902af47",
-   "image": null,
-   "published": "2026-12-22T16:30:01.000Z"
-  },
-  {
-   "headline": "When markets complicate life for policymakers",
-   "originalHeadline": "When markets complicate life for policymakers",
-   "summary": "Three lessons from three central bank meetings as the year draws to a close",
-   "why": "Stock and bond markets affect pensions, savings and the cost of government borrowing.",
-   "topic": "markets",
-   "source": "Financial Times",
-   "link": "https://www.ft.com/content/03316b8a-8f30-417f-ad5f-610ff50f210f",
-   "image": null,
-   "published": "2026-12-22T12:30:02.000Z"
-  },
-  {
-   "headline": "Chip stocks fall on US export curbs",
-   "originalHeadline": "Chip stocks fall on US export curbs",
-   "summary": "Legislation passed on Monday threatens to reignite trade tensions between Washington and Beijing",
-   "why": "Trade rules affect the price and availability of things we buy from abroad.",
-   "topic": "trade",
-   "source": "Financial Times",
-   "link": "https://www.ft.com/content/e067585f-172f-41df-9175-4821b3e83215",
-   "image": null,
-   "published": "2026-12-22T22:22:26.000Z"
   },
   {
    "headline": "China and EU criticise US move to restrict AI chip exports",
@@ -716,7 +716,7 @@
     ],
     [
      "2026-12",
-     1.2793
+     1.2737
     ]
    ],
    "eur": [
@@ -1006,7 +1006,7 @@
     ],
     [
      "2026-12",
-     1.195
+     1.1938
     ]
    ],
    "jpy": [
@@ -1296,7 +1296,7 @@
     ],
     [
      "2026-12",
-     206.7477
+     206.2375
     ]
    ]
   },
