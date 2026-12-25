@@ -1,7 +1,29 @@
 {
- "updated": "2026-12-24T13:45:11.928Z",
+ "updated": "2026-12-25T13:39:27.694Z",
  "plainEnglish": false,
  "uk": [
+  {
+   "headline": "Sheep, takeaway chicken and boxes of rubbish: a year of quirky tax disputes",
+   "originalHeadline": "Sheep, takeaway chicken and boxes of rubbish: a year of quirky tax disputes",
+   "summary": "England’s tax judges have had to grapple with difficult questions in 2026, from BBQ sauce to teeth aligners",
+   "why": "Government tax and spending choices change what you pay and the public services you get.",
+   "topic": "tax",
+   "source": "Financial Times",
+   "link": "https://www.ft.com/content/0b8d8f56-c8fd-45b0-a097-8dffb136060f",
+   "image": null,
+   "published": "2026-12-25T05:00:18.000Z"
+  },
+  {
+   "headline": "Council seeks to reassure people over bank details request",
+   "originalHeadline": "Council seeks to reassure people over bank details request",
+   "summary": "Colchester City Council has been contacting about 15,000 households about banking details.",
+   "why": "What happens to big companies affects jobs, prices and pensions.",
+   "topic": "business",
+   "source": "BBC News",
+   "link": "https://www.bbc.co.uk/news/articles/c90kk8n5yxm0o",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/bec0/live/8a284cf0-ff8b-11f1-9dfe-497ae87e6995.jpg",
+   "published": "2026-12-24T15:44:29.000Z"
+  },
   {
    "headline": "What's happening to the UK economy and how does it affect you?",
    "originalHeadline": "What's happening to the UK economy and how does it affect you?",
@@ -25,17 +47,6 @@
    "published": "2026-12-23T14:00:00.000Z"
   },
   {
-   "headline": "Record numbers juggling two jobs, university says",
-   "originalHeadline": "Record numbers juggling two jobs, university says",
-   "summary": "Research suggests more people than ever are taking on two jobs to sustain reasonable living costs.",
-   "why": "Jobs and pay are the biggest driver of how well-off households feel.",
-   "topic": "jobs",
-   "source": "BBC News",
-   "link": "https://www.bbc.co.uk/news/articles/c9gkk75zevkko",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/6d60/live/b98b1780-fecc-11f1-83aa-1be806eb3ef7.jpg",
-   "published": "2026-12-24T06:22:37.000Z"
-  },
-  {
    "headline": "UK imports of prefabricated Chinese steel more than doubled in 2026",
    "originalHeadline": "UK imports of prefabricated Chinese steel more than doubled in 2026",
    "summary": "Influx of cheap products poses existential threat to domestic industry despite introduction of trade defences",
@@ -56,20 +67,42 @@
    "link": "https://www.ft.com/content/18c39e5f-577e-4636-b65a-4c583ba0436a",
    "image": null,
    "published": "2026-12-23T05:30:02.000Z"
-  },
-  {
-   "headline": "Scottish salmon farms paid too little rent for the seabed, say experts",
-   "originalHeadline": "Scottish salmon farms paid too little rent for the seabed, say experts",
-   "summary": "Crown Estate Scotland collected just £12.5mn in rents from the aquaculture industry in the year to March 2025",
-   "why": "Housing is most people's biggest monthly cost.",
-   "topic": "housing",
-   "source": "Financial Times",
-   "link": "https://www.ft.com/content/070050c7-27e8-45e6-8ad6-b6c83a28df27",
-   "image": null,
-   "published": "2026-12-24T05:00:18.000Z"
   }
  ],
  "world": [
+  {
+   "headline": "Energy-importing countries paid $680bn extra for fuel in 2026",
+   "originalHeadline": "Energy-importing countries paid $680bn extra for fuel in 2026",
+   "summary": "Iran war and Ukrainian attacks on Russian oil infrastructure pushed up costs",
+   "why": "Energy costs feed into household bills and the price of almost everything else.",
+   "topic": "energy",
+   "source": "Financial Times",
+   "link": "https://www.ft.com/content/b86bd5f9-5c82-4830-8ddb-cb3d2fc12723",
+   "image": null,
+   "published": "2026-12-25T05:00:18.000Z"
+  },
+  {
+   "headline": "Swiss Army knife regears for mushrooms and 3D printing after Trump tariff hit",
+   "originalHeadline": "Swiss Army knife regears for mushrooms and 3D printing after Trump tariff hit",
+   "summary": "Manufacturer Victorinox is struggling with US import tariffs of almost 30% on its Swiss-made knives",
+   "why": "Trade rules affect the price and availability of things we buy from abroad.",
+   "topic": "trade",
+   "source": "Financial Times",
+   "link": "https://www.ft.com/content/28b534e2-cd13-4618-a6a2-113a9ec8f872",
+   "image": null,
+   "published": "2026-12-25T05:00:09.000Z"
+  },
+  {
+   "headline": "Trump set to impose export controls on AI chips to China",
+   "originalHeadline": "Trump set to impose export controls on AI chips to China",
+   "summary": "President says he will not veto the legislation even though it will ‘cause lots of problems’ amid fragile trade truce",
+   "why": "Trade rules affect the price and availability of things we buy from abroad.",
+   "topic": "trade",
+   "source": "Financial Times",
+   "link": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2",
+   "image": null,
+   "published": "2026-12-24T22:09:34.000Z"
+  },
   {
    "headline": "China’s export curbs on mini jet engines punish Ukraine’s war effort",
    "originalHeadline": "China’s export curbs on mini jet engines punish Ukraine’s war effort",
@@ -80,39 +113,6 @@
    "link": "https://www.ft.com/content/54a70def-fd70-4950-bea6-4cfa0bd42def",
    "image": null,
    "published": "2026-12-24T05:00:09.000Z"
-  },
-  {
-   "headline": "Euro set for biggest yearly drop in more than a decade",
-   "originalHeadline": "Euro set for biggest yearly drop in more than a decade",
-   "summary": "France’s bond market sell-off and high energy prices help reverse most of last year’s gains for the single currency",
-   "why": "Currency moves change the cost of holidays abroad and imported goods.",
-   "topic": "money",
-   "source": "Financial Times",
-   "link": "https://www.ft.com/content/48c52399-8d00-40d8-a6a9-28c56d3ad602",
-   "image": null,
-   "published": "2026-12-22T16:20:50.000Z"
-  },
-  {
-   "headline": "US and China agree 6-month extension to trade truce",
-   "originalHeadline": "US and China agree 6-month extension to trade truce",
-   "summary": "Treasury secretary Scott Bessent says two nations agree to move Busan Agreement expiration to July",
-   "why": "Government tax and spending choices change what you pay and the public services you get.",
-   "topic": "tax",
-   "source": "Financial Times",
-   "link": "https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5",
-   "image": null,
-   "published": "2026-12-24T05:28:15.000Z"
-  },
-  {
-   "headline": "Hark! The Markangel Carney sings",
-   "originalHeadline": "Hark! The Markangel Carney sings",
-   "summary": "A global trade nativity story with three wise men and a Starlink in the east",
-   "why": "Trade rules affect the price and availability of things we buy from abroad.",
-   "topic": "trade",
-   "source": "Financial Times",
-   "link": "https://www.ft.com/content/fd7ce2be-d82f-4cf4-8257-104afb831021",
-   "image": null,
-   "published": "2026-12-24T05:00:17.000Z"
   },
   {
    "headline": "Why new US chip controls will be all but impossible to enforce",
