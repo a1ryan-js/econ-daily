@@ -1,7 +1,40 @@
 {
- "updated": "2026-12-25T13:39:27.694Z",
+ "updated": "2026-12-26T12:55:38.675Z",
  "plainEnglish": false,
  "uk": [
+  {
+   "headline": "Are influencers changing the way we see car boot sales?",
+   "originalHeadline": "Are influencers changing the way we see car boot sales?",
+   "summary": "Three car boot experts explain why younger shoppers may be turning to second-hand finds.",
+   "why": "What happens to big companies affects jobs, prices and pensions.",
+   "topic": "business",
+   "source": "BBC News",
+   "link": "https://www.bbc.co.uk/news/articles/c6n9rnnzx3eeo",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/ce7a/live/3da37460-ea58-11f1-89b9-f318b11567ea.jpg",
+   "published": "2026-12-26T07:11:56.000Z"
+  },
+  {
+   "headline": "What's happening to the UK economy and how does it affect you?",
+   "originalHeadline": "What's happening to the UK economy and how does it affect you?",
+   "summary": "The rate of UK economic growth affects things like pay increases and the amount of tax raised.",
+   "why": "Jobs and pay are the biggest driver of how well-off households feel.",
+   "topic": "jobs",
+   "source": "BBC News",
+   "link": "https://www.bbc.co.uk/news/articles/c0j7p38jg15o",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/5c0e/live/53a9b9a0-aa6b-11f0-bb1a-bf07c7ad3691.jpg",
+   "published": "2026-12-22T09:09:45.000Z"
+  },
+  {
+   "headline": "The noisiest London Underground journeys, measured",
+   "originalHeadline": "The noisiest London Underground journeys, measured",
+   "summary": "Experts say that regular trips on some Tube lines pose a danger to passengers’ hearing",
+   "why": "What happens to big companies affects jobs, prices and pensions.",
+   "topic": "business",
+   "source": "Financial Times",
+   "link": "https://www.ft.com/content/895989dd-1629-40e1-915b-329ff8c81bda",
+   "image": null,
+   "published": "2026-12-26T05:00:10.000Z"
+  },
   {
    "headline": "Sheep, takeaway chicken and boxes of rubbish: a year of quirky tax disputes",
    "originalHeadline": "Sheep, takeaway chicken and boxes of rubbish: a year of quirky tax disputes",
@@ -25,17 +58,6 @@
    "published": "2026-12-24T15:44:29.000Z"
   },
   {
-   "headline": "What's happening to the UK economy and how does it affect you?",
-   "originalHeadline": "What's happening to the UK economy and how does it affect you?",
-   "summary": "The rate of UK economic growth affects things like pay increases and the amount of tax raised.",
-   "why": "Jobs and pay are the biggest driver of how well-off households feel.",
-   "topic": "jobs",
-   "source": "BBC News",
-   "link": "https://www.bbc.co.uk/news/articles/c0j7p38jg15o",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/5c0e/live/53a9b9a0-aa6b-11f0-bb1a-bf07c7ad3691.jpg",
-   "published": "2026-12-22T09:09:45.000Z"
-  },
-  {
    "headline": "Minutes of the Meeting of the Court of Directors held on 22 October 2026",
    "originalHeadline": "Minutes of the Meeting of the Court of Directors held on 22 October 2026",
    "summary": "The Bank's Court of Directors acts as a unitary board, setting the organisation's strategy and budget and taking key decisions on resourcing and appointments. Required to meet a minimum seven times per year, it has five executive members from the Bank and up to nine non-executive members.",
@@ -45,31 +67,42 @@
    "link": "https://www.bankofengland.co.uk/minutes/2026/december/court-minutes-22-october-2026",
    "image": null,
    "published": "2026-12-23T14:00:00.000Z"
-  },
-  {
-   "headline": "UK imports of prefabricated Chinese steel more than doubled in 2026",
-   "originalHeadline": "UK imports of prefabricated Chinese steel more than doubled in 2026",
-   "summary": "Influx of cheap products poses existential threat to domestic industry despite introduction of trade defences",
-   "why": "Trade rules affect the price and availability of things we buy from abroad.",
-   "topic": "trade",
-   "source": "Financial Times",
-   "link": "https://www.ft.com/content/3e01818c-77a3-499f-b30b-a23d62842be0",
-   "image": null,
-   "published": "2026-12-24T05:00:27.000Z"
-  },
-  {
-   "headline": "Bank of England to raise rates in February and then pause in a central scenario",
-   "originalHeadline": "Bank of England to raise rates in February and then pause in a central scenario",
-   "summary": "Read the BoE’s December forecast from the FT’s Monetary Policy Radar team",
-   "why": "Interest rates decide how much it costs to borrow (mortgages, loans, credit cards) and how much savers earn.",
-   "topic": "rates",
-   "source": "Financial Times",
-   "link": "https://www.ft.com/content/18c39e5f-577e-4636-b65a-4c583ba0436a",
-   "image": null,
-   "published": "2026-12-23T05:30:02.000Z"
   }
  ],
  "world": [
+  {
+   "headline": "Mexico’s drive to build a chip sector on back of AI boom",
+   "originalHeadline": "Mexico’s drive to build a chip sector on back of AI boom",
+   "summary": "US infrastructure spending is fuelling a surge in Mexican tech exports, but the country wants a bigger share of the rewards",
+   "why": "Government tax and spending choices change what you pay and the public services you get.",
+   "topic": "tax",
+   "source": "Financial Times",
+   "link": "https://www.ft.com/content/07765ca9-1f3a-4a12-be50-782b84ca906e",
+   "image": null,
+   "published": "2026-12-26T05:00:10.000Z"
+  },
+  {
+   "headline": "China warns of global economic chaos over US chip law",
+   "originalHeadline": "China warns of global economic chaos over US chip law",
+   "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+   "why": "Trade rules affect the price and availability of things we buy from abroad.",
+   "topic": "trade",
+   "source": "BBC News",
+   "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
+   "published": "2026-12-25T14:01:20.000Z"
+  },
+  {
+   "headline": "US chip controls would cause ‘massive shocks’ to supply chains, warns China",
+   "originalHeadline": "US chip controls would cause ‘massive shocks’ to supply chains, warns China",
+   "summary": "Beijing’s commerce ministry responds to Donald Trump’s decision to sign curbs despite trade truce",
+   "why": "Trade rules affect the price and availability of things we buy from abroad.",
+   "topic": "trade",
+   "source": "Financial Times",
+   "link": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2",
+   "image": null,
+   "published": "2026-12-25T18:18:55.000Z"
+  },
   {
    "headline": "Energy-importing countries paid $680bn extra for fuel in 2026",
    "originalHeadline": "Energy-importing countries paid $680bn extra for fuel in 2026",
@@ -82,59 +115,26 @@
    "published": "2026-12-25T05:00:18.000Z"
   },
   {
-   "headline": "Swiss Army knife regears for mushrooms and 3D printing after Trump tariff hit",
-   "originalHeadline": "Swiss Army knife regears for mushrooms and 3D printing after Trump tariff hit",
-   "summary": "Manufacturer Victorinox is struggling with US import tariffs of almost 30% on its Swiss-made knives",
-   "why": "Trade rules affect the price and availability of things we buy from abroad.",
-   "topic": "trade",
+   "headline": "Euro set for biggest yearly drop in more than a decade",
+   "originalHeadline": "Euro set for biggest yearly drop in more than a decade",
+   "summary": "France’s bond market sell-off and high energy prices help reverse most of last year’s gains for the single currency",
+   "why": "Currency moves change the cost of holidays abroad and imported goods.",
+   "topic": "money",
    "source": "Financial Times",
-   "link": "https://www.ft.com/content/28b534e2-cd13-4618-a6a2-113a9ec8f872",
+   "link": "https://www.ft.com/content/48c52399-8d00-40d8-a6a9-28c56d3ad602",
    "image": null,
-   "published": "2026-12-25T05:00:09.000Z"
+   "published": "2026-12-22T16:20:50.000Z"
   },
   {
-   "headline": "Trump set to impose export controls on AI chips to China",
-   "originalHeadline": "Trump set to impose export controls on AI chips to China",
-   "summary": "President says he will not veto the legislation even though it will ‘cause lots of problems’ amid fragile trade truce",
-   "why": "Trade rules affect the price and availability of things we buy from abroad.",
-   "topic": "trade",
-   "source": "Financial Times",
-   "link": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2",
-   "image": null,
-   "published": "2026-12-24T22:09:34.000Z"
-  },
-  {
-   "headline": "China’s export curbs on mini jet engines punish Ukraine’s war effort",
-   "originalHeadline": "China’s export curbs on mini jet engines punish Ukraine’s war effort",
-   "summary": "Kyiv officials and defence manufacturers say Chinese trade regime is harder on Ukraine than on Russian companies",
-   "why": "Trade rules affect the price and availability of things we buy from abroad.",
-   "topic": "trade",
-   "source": "Financial Times",
-   "link": "https://www.ft.com/content/54a70def-fd70-4950-bea6-4cfa0bd42def",
-   "image": null,
-   "published": "2026-12-24T05:00:09.000Z"
-  },
-  {
-   "headline": "Why new US chip controls will be all but impossible to enforce",
-   "originalHeadline": "Why new US chip controls will be all but impossible to enforce",
-   "summary": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
-   "why": "What happens to big companies affects jobs, prices and pensions.",
-   "topic": "business",
-   "source": "BBC News",
-   "link": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/d9c8/live/5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg",
-   "published": "2026-12-23T09:57:01.000Z"
-  },
-  {
-   "headline": "China and EU criticise US move to restrict AI chip exports",
-   "originalHeadline": "China and EU criticise US move to restrict AI chip exports",
-   "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
+   "headline": "US and China agree to extend trade truce by six months",
+   "originalHeadline": "US and China agree to extend trade truce by six months",
+   "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
    "why": "Trade rules affect the price and availability of things we buy from abroad.",
    "topic": "trade",
    "source": "BBC News",
-   "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
-   "published": "2026-12-22T14:38:28.000Z"
+   "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
+   "published": "2026-12-24T14:25:11.000Z"
   }
  ],
  "data": {
