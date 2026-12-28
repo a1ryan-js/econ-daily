@@ -1,28 +1,50 @@
 {
- "updated": "2026-12-27T13:06:36.480Z",
+ "updated": "2026-12-28T16:29:06.390Z",
  "plainEnglish": false,
  "uk": [
   {
-   "headline": "The woman who went from bankruptcy to helping others with money woes",
-   "originalHeadline": "The woman who went from bankruptcy to helping others with money woes",
-   "summary": "Joy Edwards, from Huddersfield, says she wants to \"pay it forward\" after her own cash struggles.",
-   "why": "Jobs and pay are the biggest driver of how well-off households feel.",
-   "topic": "jobs",
-   "source": "BBC News",
-   "link": "https://www.bbc.co.uk/news/articles/ck9ddlx1gnz5o",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/573f/live/bc68d140-ffb7-11f1-8339-b1ccc0a8b0b9.jpg",
-   "published": "2026-12-27T07:22:19.000Z"
+   "headline": "London house prices set to fall further in 2027, according to FT poll",
+   "originalHeadline": "London house prices set to fall further in 2027, according to FT poll",
+   "summary": "High mortgage rates could weigh on demand in the capital, which other UK regions have outperformed for years",
+   "why": "Housing is most people's biggest monthly cost.",
+   "topic": "housing",
+   "source": "Financial Times",
+   "link": "https://www.ft.com/content/9038969f-1aec-44cf-a1e8-52c6a3c5db9b",
+   "image": null,
+   "published": "2026-12-28T05:00:21.000Z"
   },
   {
-   "headline": "Boxing Day sales footfall down 11% year on year",
-   "originalHeadline": "Boxing Day sales footfall down 11% year on year",
-   "summary": "Figures from MRI Software show footfall across all UK retail destinations was 11% below last year's level.",
+   "headline": "Tories plan pension overhaul to ‘unleash’ investment in UK stocks",
+   "originalHeadline": "Tories plan pension overhaul to ‘unleash’ investment in UK stocks",
+   "summary": "Party wants to give individual pension savers greater choice",
+   "why": "Stock and bond markets affect pensions, savings and the cost of government borrowing.",
+   "topic": "markets",
+   "source": "Financial Times",
+   "link": "https://www.ft.com/content/093f20a8-586c-462e-8c21-f03f5028ea5e",
+   "image": null,
+   "published": "2026-12-28T05:00:21.000Z"
+  },
+  {
+   "headline": "Voters will not wait another decade for change, union chief warns Burnham",
+   "originalHeadline": "Voters will not wait another decade for change, union chief warns Burnham",
+   "summary": "TUC chief Paul Nowak says UK prime minister needs to be ‘more ambitious’ and deliver greater support on energy bills",
+   "why": "Energy costs feed into household bills and the price of almost everything else.",
+   "topic": "energy",
+   "source": "Financial Times",
+   "link": "https://www.ft.com/content/903483be-6f58-4e44-8b86-5d1e6dbbd2c8",
+   "image": null,
+   "published": "2026-12-28T00:01:00.000Z"
+  },
+  {
+   "headline": "Grid delays threaten UK’s switch to electric buses and trucks",
+   "originalHeadline": "Grid delays threaten UK’s switch to electric buses and trucks",
+   "summary": "Transport companies want to be prioritised alongside other heavy industries in net zero push",
    "why": "What happens to big companies affects jobs, prices and pensions.",
    "topic": "business",
-   "source": "BBC News",
-   "link": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a6dd/live/8fccf430-014d-11f2-b462-6bbda1ac84cb.jpg",
-   "published": "2026-12-26T18:08:04.000Z"
+   "source": "Financial Times",
+   "link": "https://www.ft.com/content/acf05267-6296-4b58-9af2-e6f9c1c47da8",
+   "image": null,
+   "published": "2026-12-28T05:00:02.000Z"
   },
   {
    "headline": "What's happening to the UK economy and how does it affect you?",
@@ -36,40 +58,40 @@
    "published": "2026-12-22T09:09:45.000Z"
   },
   {
-   "headline": "Are influencers changing the way we see car boot sales?",
-   "originalHeadline": "Are influencers changing the way we see car boot sales?",
-   "summary": "Three car boot experts explain why younger shoppers may be turning to second-hand finds.",
-   "why": "What happens to big companies affects jobs, prices and pensions.",
-   "topic": "business",
+   "headline": "The woman who went from bankruptcy to helping others with money woes",
+   "originalHeadline": "The woman who went from bankruptcy to helping others with money woes",
+   "summary": "Joy Edwards, from Huddersfield, says she wants to \"pay it forward\" after her own cash struggles.",
+   "why": "Jobs and pay are the biggest driver of how well-off households feel.",
+   "topic": "jobs",
    "source": "BBC News",
-   "link": "https://www.bbc.co.uk/news/articles/c6n9rnnzx3eeo",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/ce7a/live/3da37460-ea58-11f1-89b9-f318b11567ea.jpg",
-   "published": "2026-12-26T07:11:56.000Z"
-  },
-  {
-   "headline": "Minutes of the Meeting of the Court of Directors held on 22 October 2026",
-   "originalHeadline": "Minutes of the Meeting of the Court of Directors held on 22 October 2026",
-   "summary": "The Bank's Court of Directors acts as a unitary board, setting the organisation's strategy and budget and taking key decisions on resourcing and appointments. Required to meet a minimum seven times per year, it has five executive members from the Bank and up to nine non-executive members.",
-   "why": "Government tax and spending choices change what you pay and the public services you get.",
-   "topic": "tax",
-   "source": "Bank of England",
-   "link": "https://www.bankofengland.co.uk/minutes/2026/december/court-minutes-22-october-2026",
-   "image": null,
-   "published": "2026-12-23T14:00:00.000Z"
-  },
-  {
-   "headline": "The noisiest London Underground journeys, measured",
-   "originalHeadline": "The noisiest London Underground journeys, measured",
-   "summary": "Experts say that regular trips on some Tube lines pose a danger to passengers’ hearing",
-   "why": "What happens to big companies affects jobs, prices and pensions.",
-   "topic": "business",
-   "source": "Financial Times",
-   "link": "https://www.ft.com/content/895989dd-1629-40e1-915b-329ff8c81bda",
-   "image": null,
-   "published": "2026-12-26T05:00:10.000Z"
+   "link": "https://www.bbc.co.uk/news/articles/ck9ddlx1gnz5o",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/573f/live/bc68d140-ffb7-11f1-8339-b1ccc0a8b0b9.jpg",
+   "published": "2026-12-27T07:22:19.000Z"
   }
  ],
  "world": [
+  {
+   "headline": "China puts brakes on infrastructure spending splurge",
+   "originalHeadline": "China puts brakes on infrastructure spending splurge",
+   "summary": "Slowdown in investment comes as world’s second-largest economy relies heavily on exports for growth",
+   "why": "A growing economy usually means more jobs and higher pay; a shrinking one, the opposite.",
+   "topic": "growth",
+   "source": "Financial Times",
+   "link": "https://www.ft.com/content/992fce09-dec7-4c4d-83ca-2202b2c031af",
+   "image": null,
+   "published": "2026-12-28T05:00:02.000Z"
+  },
+  {
+   "headline": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+   "originalHeadline": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+   "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+   "why": "Trade rules affect the price and availability of things we buy from abroad.",
+   "topic": "trade",
+   "source": "BBC News",
+   "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
+   "published": "2026-12-28T08:29:23.000Z"
+  },
   {
    "headline": "New ECB president faces ‘baptism of fire’ over public debt and inflation",
    "originalHeadline": "New ECB president faces ‘baptism of fire’ over public debt and inflation",
@@ -80,6 +102,17 @@
    "link": "https://www.ft.com/content/b309b210-a415-445e-aaf2-13923d47ec46",
    "image": null,
    "published": "2026-12-27T05:00:20.000Z"
+  },
+  {
+   "headline": "Rising Chinese import prices threaten Europe’s cheap goods dividend",
+   "originalHeadline": "Rising Chinese import prices threaten Europe’s cheap goods dividend",
+   "summary": "Eurozone goods import prices from China have risen at an annual rate of about 10 per cent for four consecutive months",
+   "why": "When prices rise faster than pay, the money in your pocket buys less.",
+   "topic": "prices",
+   "source": "Financial Times",
+   "link": "https://www.ft.com/content/d1900b3b-a396-4892-883f-167e61ee9f54",
+   "image": null,
+   "published": "2026-12-28T05:00:02.000Z"
   },
   {
    "headline": "Global real house prices suffer longest losing streak since 2008",
@@ -102,39 +135,6 @@
    "link": "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/81df/live/40accde0-fe0e-11f1-946f-6352b676968a.jpg",
    "published": "2026-12-27T00:03:03.000Z"
-  },
-  {
-   "headline": "Top trader raises alarm on ‘Balkanisation’ of food supply",
-   "originalHeadline": "Top trader raises alarm on ‘Balkanisation’ of food supply",
-   "summary": "New American and Chinese trading blocs reshape global food market, says Olam Agri boss",
-   "why": "What happens to big companies affects jobs, prices and pensions.",
-   "topic": "business",
-   "source": "Financial Times",
-   "link": "https://www.ft.com/content/c33093f5-6156-467f-97ab-842d99cb154c",
-   "image": null,
-   "published": "2026-12-27T05:00:11.000Z"
-  },
-  {
-   "headline": "Mexico’s drive to build a chip sector on back of AI boom",
-   "originalHeadline": "Mexico’s drive to build a chip sector on back of AI boom",
-   "summary": "US infrastructure spending is fuelling a surge in Mexican tech exports, but the country wants a bigger share of the rewards",
-   "why": "Government tax and spending choices change what you pay and the public services you get.",
-   "topic": "tax",
-   "source": "Financial Times",
-   "link": "https://www.ft.com/content/07765ca9-1f3a-4a12-be50-782b84ca906e",
-   "image": null,
-   "published": "2026-12-26T05:00:10.000Z"
-  },
-  {
-   "headline": "China warns of global economic chaos over US chip law",
-   "originalHeadline": "China warns of global economic chaos over US chip law",
-   "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
-   "why": "Trade rules affect the price and availability of things we buy from abroad.",
-   "topic": "trade",
-   "source": "BBC News",
-   "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
-   "published": "2026-12-25T14:01:20.000Z"
   }
  ],
  "data": {
