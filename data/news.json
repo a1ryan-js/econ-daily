@@ -1,7 +1,40 @@
 {
- "updated": "2026-12-28T16:29:06.390Z",
+ "updated": "2026-12-29T14:56:37.044Z",
  "plainEnglish": false,
  "uk": [
+  {
+   "headline": "Cost of living increases debt concerns",
+   "originalHeadline": "Cost of living increases debt concerns",
+   "summary": "One charity says it is expecting \"record numbers of clients coming to register for help\".",
+   "why": "When prices rise faster than pay, the money in your pocket buys less.",
+   "topic": "prices",
+   "source": "BBC News",
+   "link": "https://www.bbc.co.uk/news/articles/cwkgg05kpddmo",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/0f3c/live/9e40da90-0364-11f2-8fac-033f5ae4e0aa.jpg",
+   "published": "2026-12-29T06:28:44.000Z"
+  },
+  {
+   "headline": "Discount retailer Poundstretcher on brink of administration",
+   "originalHeadline": "Discount retailer Poundstretcher on brink of administration",
+   "summary": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
+   "why": "What happens to big companies affects jobs, prices and pensions.",
+   "topic": "business",
+   "source": "BBC News",
+   "link": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/cc69/live/c4e5d310-02bc-11f2-8f7a-674c63c71558.jpg",
+   "published": "2026-12-29T13:21:02.000Z"
+  },
+  {
+   "headline": "Man who sofa surfed for two years calls for housing action",
+   "originalHeadline": "Man who sofa surfed for two years calls for housing action",
+   "summary": "Barry Gelling sought help from charity Housing Matters before securing a home in Ramsey.",
+   "why": "Housing is most people's biggest monthly cost.",
+   "topic": "housing",
+   "source": "BBC News",
+   "link": "https://www.bbc.co.uk/news/articles/c34gnz0z52jko",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/764e/live/2dbc1170-ffa6-11f1-ac92-95e673322aa2.jpg",
+   "published": "2026-12-29T07:10:17.000Z"
+  },
   {
    "headline": "London house prices set to fall further in 2027, according to FT poll",
    "originalHeadline": "London house prices set to fall further in 2027, according to FT poll",
@@ -14,6 +47,17 @@
    "published": "2026-12-28T05:00:21.000Z"
   },
   {
+   "headline": "UK banks fight their version of the £100k tax trap",
+   "originalHeadline": "UK banks fight their version of the £100k tax trap",
+   "summary": "Rules designed to keep lenders safe are deterring mergers that might otherwise help boost business",
+   "why": "Government tax and spending choices change what you pay and the public services you get.",
+   "topic": "tax",
+   "source": "Financial Times",
+   "link": "https://www.ft.com/content/a925e432-f829-4aee-ade6-5eee5fa96fbc",
+   "image": null,
+   "published": "2026-12-29T05:00:12.000Z"
+  },
+  {
    "headline": "Tories plan pension overhaul to ‘unleash’ investment in UK stocks",
    "originalHeadline": "Tories plan pension overhaul to ‘unleash’ investment in UK stocks",
    "summary": "Party wants to give individual pension savers greater choice",
@@ -23,53 +67,20 @@
    "link": "https://www.ft.com/content/093f20a8-586c-462e-8c21-f03f5028ea5e",
    "image": null,
    "published": "2026-12-28T05:00:21.000Z"
-  },
-  {
-   "headline": "Voters will not wait another decade for change, union chief warns Burnham",
-   "originalHeadline": "Voters will not wait another decade for change, union chief warns Burnham",
-   "summary": "TUC chief Paul Nowak says UK prime minister needs to be ‘more ambitious’ and deliver greater support on energy bills",
-   "why": "Energy costs feed into household bills and the price of almost everything else.",
-   "topic": "energy",
-   "source": "Financial Times",
-   "link": "https://www.ft.com/content/903483be-6f58-4e44-8b86-5d1e6dbbd2c8",
-   "image": null,
-   "published": "2026-12-28T00:01:00.000Z"
-  },
-  {
-   "headline": "Grid delays threaten UK’s switch to electric buses and trucks",
-   "originalHeadline": "Grid delays threaten UK’s switch to electric buses and trucks",
-   "summary": "Transport companies want to be prioritised alongside other heavy industries in net zero push",
-   "why": "What happens to big companies affects jobs, prices and pensions.",
-   "topic": "business",
-   "source": "Financial Times",
-   "link": "https://www.ft.com/content/acf05267-6296-4b58-9af2-e6f9c1c47da8",
-   "image": null,
-   "published": "2026-12-28T05:00:02.000Z"
-  },
-  {
-   "headline": "What's happening to the UK economy and how does it affect you?",
-   "originalHeadline": "What's happening to the UK economy and how does it affect you?",
-   "summary": "The rate of UK economic growth affects things like pay increases and the amount of tax raised.",
-   "why": "Jobs and pay are the biggest driver of how well-off households feel.",
-   "topic": "jobs",
-   "source": "BBC News",
-   "link": "https://www.bbc.co.uk/news/articles/c0j7p38jg15o",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/5c0e/live/53a9b9a0-aa6b-11f0-bb1a-bf07c7ad3691.jpg",
-   "published": "2026-12-22T09:09:45.000Z"
-  },
-  {
-   "headline": "The woman who went from bankruptcy to helping others with money woes",
-   "originalHeadline": "The woman who went from bankruptcy to helping others with money woes",
-   "summary": "Joy Edwards, from Huddersfield, says she wants to \"pay it forward\" after her own cash struggles.",
-   "why": "Jobs and pay are the biggest driver of how well-off households feel.",
-   "topic": "jobs",
-   "source": "BBC News",
-   "link": "https://www.bbc.co.uk/news/articles/ck9ddlx1gnz5o",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/573f/live/bc68d140-ffb7-11f1-8339-b1ccc0a8b0b9.jpg",
-   "published": "2026-12-27T07:22:19.000Z"
   }
  ],
  "world": [
+  {
+   "headline": "Analysts’ views: hopes high for better performance in 2027 after difficult year",
+   "originalHeadline": "Analysts’ views: hopes high for better performance in 2027 after difficult year",
+   "summary": "War in Iran hindered accurate forecasts for central bank rate paths",
+   "why": "Interest rates decide how much it costs to borrow (mortgages, loans, credit cards) and how much savers earn.",
+   "topic": "rates",
+   "source": "Financial Times",
+   "link": "https://www.ft.com/content/35ce624b-428c-413a-aa9f-0bae178d050e",
+   "image": null,
+   "published": "2026-12-29T05:30:02.000Z"
+  },
   {
    "headline": "China puts brakes on infrastructure spending splurge",
    "originalHeadline": "China puts brakes on infrastructure spending splurge",
@@ -82,6 +93,28 @@
    "published": "2026-12-28T05:00:02.000Z"
   },
   {
+   "headline": "Brazil’s corporate defaults reach highest level in a decade",
+   "originalHeadline": "Brazil’s corporate defaults reach highest level in a decade",
+   "summary": "Elevated interest rates put pressure on companies",
+   "why": "What happens to big companies affects jobs, prices and pensions.",
+   "topic": "business",
+   "source": "Financial Times",
+   "link": "https://www.ft.com/content/0b200d1e-268f-41bc-ac08-eb90c0356588",
+   "image": null,
+   "published": "2026-12-29T11:00:02.000Z"
+  },
+  {
+   "headline": "Eight charts that show where the world is heading",
+   "originalHeadline": "Eight charts that show where the world is heading",
+   "summary": "Will AI transform the economy? And what will happen to Manchester City?",
+   "why": "What happens to big companies affects jobs, prices and pensions.",
+   "topic": "business",
+   "source": "Financial Times",
+   "link": "https://www.ft.com/content/9e955f9b-6b0c-4aa0-9301-40aed1784490",
+   "image": null,
+   "published": "2026-12-29T05:00:12.000Z"
+  },
+  {
    "headline": "Trump says he will not sign bill that puts tight limits on AI chip exports",
    "originalHeadline": "Trump says he will not sign bill that puts tight limits on AI chip exports",
    "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
@@ -91,39 +124,6 @@
    "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
    "published": "2026-12-28T08:29:23.000Z"
-  },
-  {
-   "headline": "New ECB president faces ‘baptism of fire’ over public debt and inflation",
-   "originalHeadline": "New ECB president faces ‘baptism of fire’ over public debt and inflation",
-   "summary": "Economists polled by the FT cite a potential sovereign debt crisis among Pablo Hernández de Cos’s biggest challenges when he takes the helm in February",
-   "why": "Interest rates decide how much it costs to borrow (mortgages, loans, credit cards) and how much savers earn.",
-   "topic": "rates",
-   "source": "Financial Times",
-   "link": "https://www.ft.com/content/b309b210-a415-445e-aaf2-13923d47ec46",
-   "image": null,
-   "published": "2026-12-27T05:00:20.000Z"
-  },
-  {
-   "headline": "Rising Chinese import prices threaten Europe’s cheap goods dividend",
-   "originalHeadline": "Rising Chinese import prices threaten Europe’s cheap goods dividend",
-   "summary": "Eurozone goods import prices from China have risen at an annual rate of about 10 per cent for four consecutive months",
-   "why": "When prices rise faster than pay, the money in your pocket buys less.",
-   "topic": "prices",
-   "source": "Financial Times",
-   "link": "https://www.ft.com/content/d1900b3b-a396-4892-883f-167e61ee9f54",
-   "image": null,
-   "published": "2026-12-28T05:00:02.000Z"
-  },
-  {
-   "headline": "Global real house prices suffer longest losing streak since 2008",
-   "originalHeadline": "Global real house prices suffer longest losing streak since 2008",
-   "summary": "Rises in interest rates and strains on household budgets have put pressure on property markets in many economies",
-   "why": "Housing is most people's biggest monthly cost.",
-   "topic": "housing",
-   "source": "Financial Times",
-   "link": "https://www.ft.com/content/0ab543a7-7afb-4aa5-b743-95408def1759",
-   "image": null,
-   "published": "2026-12-26T14:00:09.000Z"
   },
   {
    "headline": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
@@ -716,7 +716,7 @@
     ],
     [
      "2026-12",
-     1.2737
+     1.2794
     ]
    ],
    "eur": [
@@ -1006,7 +1006,7 @@
     ],
     [
      "2026-12",
-     1.1938
+     1.1954
     ]
    ],
    "jpy": [
@@ -1296,7 +1296,7 @@
     ],
     [
      "2026-12",
-     206.2375
+     207.2372
     ]
    ]
   },
