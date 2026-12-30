@@ -1,7 +1,18 @@
 {
- "updated": "2026-12-29T14:56:37.044Z",
+ "updated": "2026-12-30T14:12:52.858Z",
  "plainEnglish": false,
  "uk": [
+  {
+   "headline": "UK house prices fell this year for first time since 2023, says Nationwide",
+   "originalHeadline": "UK house prices fell this year for first time since 2023, says Nationwide",
+   "summary": "Higher mortgage rates and weak consumer confidence hit property market",
+   "why": "Housing is most people's biggest monthly cost.",
+   "topic": "housing",
+   "source": "Financial Times",
+   "link": "https://www.ft.com/content/f74a379d-8591-478a-a71c-1516867e243e",
+   "image": null,
+   "published": "2026-12-30T08:42:41.000Z"
+  },
   {
    "headline": "Cost of living increases debt concerns",
    "originalHeadline": "Cost of living increases debt concerns",
@@ -22,7 +33,7 @@
    "source": "BBC News",
    "link": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/cc69/live/c4e5d310-02bc-11f2-8f7a-674c63c71558.jpg",
-   "published": "2026-12-29T13:21:02.000Z"
+   "published": "2026-12-29T16:18:28.000Z"
   },
   {
    "headline": "Man who sofa surfed for two years calls for housing action",
@@ -36,6 +47,17 @@
    "published": "2026-12-29T07:10:17.000Z"
   },
   {
+   "headline": "Five simple ways to reset your finances in 2027",
+   "originalHeadline": "Five simple ways to reset your finances in 2027",
+   "summary": "Resolving to be better with money in the year ahead? Here’s what Claer Barrett recommends",
+   "why": "What happens to big companies affects jobs, prices and pensions.",
+   "topic": "business",
+   "source": "Financial Times",
+   "link": "https://www.ft.com/content/9dae42c1-66a9-413e-919f-31b0679c217b",
+   "image": null,
+   "published": "2026-12-30T05:07:42.000Z"
+  },
+  {
    "headline": "London house prices set to fall further in 2027, according to FT poll",
    "originalHeadline": "London house prices set to fall further in 2027, according to FT poll",
    "summary": "High mortgage rates could weigh on demand in the capital, which other UK regions have outperformed for years",
@@ -45,74 +67,52 @@
    "link": "https://www.ft.com/content/9038969f-1aec-44cf-a1e8-52c6a3c5db9b",
    "image": null,
    "published": "2026-12-28T05:00:21.000Z"
-  },
-  {
-   "headline": "UK banks fight their version of the £100k tax trap",
-   "originalHeadline": "UK banks fight their version of the £100k tax trap",
-   "summary": "Rules designed to keep lenders safe are deterring mergers that might otherwise help boost business",
-   "why": "Government tax and spending choices change what you pay and the public services you get.",
-   "topic": "tax",
-   "source": "Financial Times",
-   "link": "https://www.ft.com/content/a925e432-f829-4aee-ade6-5eee5fa96fbc",
-   "image": null,
-   "published": "2026-12-29T05:00:12.000Z"
-  },
-  {
-   "headline": "Tories plan pension overhaul to ‘unleash’ investment in UK stocks",
-   "originalHeadline": "Tories plan pension overhaul to ‘unleash’ investment in UK stocks",
-   "summary": "Party wants to give individual pension savers greater choice",
-   "why": "Stock and bond markets affect pensions, savings and the cost of government borrowing.",
-   "topic": "markets",
-   "source": "Financial Times",
-   "link": "https://www.ft.com/content/093f20a8-586c-462e-8c21-f03f5028ea5e",
-   "image": null,
-   "published": "2026-12-28T05:00:21.000Z"
   }
  ],
  "world": [
   {
-   "headline": "Analysts’ views: hopes high for better performance in 2027 after difficult year",
-   "originalHeadline": "Analysts’ views: hopes high for better performance in 2027 after difficult year",
-   "summary": "War in Iran hindered accurate forecasts for central bank rate paths",
+   "headline": "Trump tracker: the latest data on US tariffs, trade and economy",
+   "originalHeadline": "Trump tracker: the latest data on US tariffs, trade and economy",
+   "summary": "Follow the latest impact of tariffs amid the president’s ongoing trade war",
+   "why": "Trade rules affect the price and availability of things we buy from abroad.",
+   "topic": "trade",
+   "source": "Financial Times",
+   "link": "https://www.ft.com/content/2c473393-35fb-479d-8bba-236a1a98087c",
+   "image": null,
+   "published": "2026-12-30T13:50:52.000Z"
+  },
+  {
+   "headline": "Tariff fears drive record traffic at critical US port for Asian imports",
+   "originalHeadline": "Tariff fears drive record traffic at critical US port for Asian imports",
+   "summary": "Port of Long Beach on track for its busiest year ever as Christmas goods were shipped earlier to avoid duty",
+   "why": "Trade rules affect the price and availability of things we buy from abroad.",
+   "topic": "trade",
+   "source": "Financial Times",
+   "link": "https://www.ft.com/content/618538c1-015b-42b5-af32-dd4cd960082d",
+   "image": null,
+   "published": "2026-12-30T05:00:13.000Z"
+  },
+  {
+   "headline": "How China’s illicit Nvidia chip trade intersects with its AI industry",
+   "originalHeadline": "How China’s illicit Nvidia chip trade intersects with its AI industry",
+   "summary": "Corporate ties reveal how companies selling smuggled Nvidia chips are building legitimate technology businesses",
+   "why": "Trade rules affect the price and availability of things we buy from abroad.",
+   "topic": "trade",
+   "source": "Financial Times",
+   "link": "https://www.ft.com/content/57666aba-8ea5-4edf-ae60-21bf45c1bf31",
+   "image": null,
+   "published": "2026-12-30T05:00:04.000Z"
+  },
+  {
+   "headline": "Revisiting our estimates for the Fed’s neutral rate",
+   "originalHeadline": "Revisiting our estimates for the Fed’s neutral rate",
+   "summary": "Rise in AI spending is pushing US equilibrium rate up",
    "why": "Interest rates decide how much it costs to borrow (mortgages, loans, credit cards) and how much savers earn.",
    "topic": "rates",
    "source": "Financial Times",
-   "link": "https://www.ft.com/content/35ce624b-428c-413a-aa9f-0bae178d050e",
+   "link": "https://www.ft.com/content/7c2b5186-3fde-4e9c-b0d8-00eba6c6a688",
    "image": null,
-   "published": "2026-12-29T05:30:02.000Z"
-  },
-  {
-   "headline": "China puts brakes on infrastructure spending splurge",
-   "originalHeadline": "China puts brakes on infrastructure spending splurge",
-   "summary": "Slowdown in investment comes as world’s second-largest economy relies heavily on exports for growth",
-   "why": "A growing economy usually means more jobs and higher pay; a shrinking one, the opposite.",
-   "topic": "growth",
-   "source": "Financial Times",
-   "link": "https://www.ft.com/content/992fce09-dec7-4c4d-83ca-2202b2c031af",
-   "image": null,
-   "published": "2026-12-28T05:00:02.000Z"
-  },
-  {
-   "headline": "Brazil’s corporate defaults reach highest level in a decade",
-   "originalHeadline": "Brazil’s corporate defaults reach highest level in a decade",
-   "summary": "Elevated interest rates put pressure on companies",
-   "why": "What happens to big companies affects jobs, prices and pensions.",
-   "topic": "business",
-   "source": "Financial Times",
-   "link": "https://www.ft.com/content/0b200d1e-268f-41bc-ac08-eb90c0356588",
-   "image": null,
-   "published": "2026-12-29T11:00:02.000Z"
-  },
-  {
-   "headline": "Eight charts that show where the world is heading",
-   "originalHeadline": "Eight charts that show where the world is heading",
-   "summary": "Will AI transform the economy? And what will happen to Manchester City?",
-   "why": "What happens to big companies affects jobs, prices and pensions.",
-   "topic": "business",
-   "source": "Financial Times",
-   "link": "https://www.ft.com/content/9e955f9b-6b0c-4aa0-9301-40aed1784490",
-   "image": null,
-   "published": "2026-12-29T05:00:12.000Z"
+   "published": "2026-12-30T04:30:03.000Z"
   },
   {
    "headline": "Trump says he will not sign bill that puts tight limits on AI chip exports",
@@ -126,15 +126,15 @@
    "published": "2026-12-28T08:29:23.000Z"
   },
   {
-   "headline": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
-   "originalHeadline": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
-   "summary": "How do Nigerians enjoy the month-long season of parties without spending money they cannot afford?",
-   "why": "Government tax and spending choices change what you pay and the public services you get.",
-   "topic": "tax",
+   "headline": "China warns of global economic chaos over US chip law",
+   "originalHeadline": "China warns of global economic chaos over US chip law",
+   "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+   "why": "Trade rules affect the price and availability of things we buy from abroad.",
+   "topic": "trade",
    "source": "BBC News",
-   "link": "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/81df/live/40accde0-fe0e-11f1-946f-6352b676968a.jpg",
-   "published": "2026-12-27T00:03:03.000Z"
+   "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
+   "published": "2026-12-25T14:01:20.000Z"
   }
  ],
  "data": {
@@ -716,7 +716,7 @@
     ],
     [
      "2026-12",
-     1.2794
+     1.2775
     ]
    ],
    "eur": [
@@ -1006,7 +1006,7 @@
     ],
     [
      "2026-12",
-     1.1954
+     1.1984
     ]
    ],
    "jpy": [
@@ -1296,7 +1296,7 @@
     ],
     [
      "2026-12",
-     207.2372
+     207.7982
     ]
    ]
   },
