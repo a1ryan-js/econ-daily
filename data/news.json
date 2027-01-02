@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T14:53:40.036Z",
+ "updated": "2027-01-02T13:35:40.308Z",
  "plainEnglish": false,
  "uk": [
   {
@@ -25,6 +25,39 @@
    "published": "2027-01-01T09:15:44.000Z"
   },
   {
+   "headline": "High earners could pay employers’ legal costs if they reject settlement offer",
+   "originalHeadline": "High earners could pay employers’ legal costs if they reject settlement offer",
+   "summary": "Contentious plan is among ministers’ proposed reforms to speed up tribunal hearings",
+   "why": "Jobs and pay are the biggest driver of how well-off households feel.",
+   "topic": "jobs",
+   "source": "Financial Times",
+   "link": "https://www.ft.com/content/a93f6584-9387-4088-99b6-119d9f7d8ece",
+   "image": null,
+   "published": "2027-01-02T05:00:39.000Z"
+  },
+  {
+   "headline": "How a London school works with employers to avoid pupils becoming Neets",
+   "originalHeadline": "How a London school works with employers to avoid pupils becoming Neets",
+   "summary": "Specialist design and engineering college involves companies including Thames Water and Costain in its teaching",
+   "why": "What happens to big companies affects jobs, prices and pensions.",
+   "topic": "business",
+   "source": "Financial Times",
+   "link": "https://www.ft.com/content/4704bac8-2112-49af-b313-0500426cb7e0",
+   "image": null,
+   "published": "2027-01-02T05:00:21.000Z"
+  },
+  {
+   "headline": "Gen Z at 30: the new economics of growing up",
+   "originalHeadline": "Gen Z at 30: the new economics of growing up",
+   "summary": "The generation has not given up on traditional money goals — it is finding new ways of pursuing them",
+   "why": "What happens to big companies affects jobs, prices and pensions.",
+   "topic": "business",
+   "source": "Financial Times",
+   "link": "https://www.ft.com/content/8156378f-1df0-40cc-bff2-67acffb261d5",
+   "image": null,
+   "published": "2027-01-02T05:00:21.000Z"
+  },
+  {
    "headline": "Scottish house prices forecast to rise faster than rest of UK in 2027",
    "originalHeadline": "Scottish house prices forecast to rise faster than rest of UK in 2027",
    "summary": "Sellers’ asking prices will rise 2% in Scotland this year compared with an average decline of 1% across Britain",
@@ -34,42 +67,20 @@
    "link": "https://www.ft.com/content/246a6272-9e2a-42d8-9c8c-35074f460feb",
    "image": null,
    "published": "2027-01-01T05:00:09.000Z"
-  },
-  {
-   "headline": "Household energy bills forecast to fall in spring - but by just 1%",
-   "originalHeadline": "Household energy bills forecast to fall in spring - but by just 1%",
-   "summary": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
-   "why": "Energy costs feed into household bills and the price of almost everything else.",
-   "topic": "energy",
-   "source": "BBC News",
-   "link": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/f288/live/4f7732b0-0549-11f2-b462-6bbda1ac84cb.jpg",
-   "published": "2026-12-31T09:21:59.000Z"
-  },
-  {
-   "headline": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
-   "originalHeadline": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
-   "summary": "Company leaders' ill-judged remarks can provoke a backlash which takes time to undo.",
-   "why": "What happens to big companies affects jobs, prices and pensions.",
-   "topic": "business",
-   "source": "BBC News",
-   "link": "https://www.bbc.co.uk/news/articles/cvj66889373do",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/9853/live/28b6cd60-0509-11f2-83aa-1be806eb3ef7.jpg",
-   "published": "2026-12-31T12:06:55.000Z"
-  },
-  {
-   "headline": "UK house prices fell this year for first time since 2023, says Nationwide",
-   "originalHeadline": "UK house prices fell this year for first time since 2023, says Nationwide",
-   "summary": "Higher mortgage rates and weak consumer confidence hit property market",
-   "why": "Housing is most people's biggest monthly cost.",
-   "topic": "housing",
-   "source": "Financial Times",
-   "link": "https://www.ft.com/content/f74a379d-8591-478a-a71c-1516867e243e",
-   "image": null,
-   "published": "2026-12-30T08:42:41.000Z"
   }
  ],
  "world": [
+  {
+   "headline": "Middle East conflict could tip world closer to recession, economist warns",
+   "originalHeadline": "Middle East conflict could tip world closer to recession, economist warns",
+   "summary": "Higher energy costs and mortgage rates are \"almost inevitable\" if the latest escalation between the US, Israel, and Iran continues, Professor Mohamed El-Erian says.",
+   "why": "Interest rates decide how much it costs to borrow (mortgages, loans, credit cards) and how much savers earn.",
+   "topic": "rates",
+   "source": "BBC News",
+   "link": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/9479/live/21f521b0-069a-11f2-b95c-3b742ce37f43.jpg",
+   "published": "2027-01-02T10:51:56.000Z"
+  },
   {
    "headline": "Big economies set to withstand AI jobs disruption in 2027, FT poll finds",
    "originalHeadline": "Big economies set to withstand AI jobs disruption in 2027, FT poll finds",
@@ -93,6 +104,17 @@
    "published": "2027-01-01T05:00:09.000Z"
   },
   {
+   "headline": "Explosions rock Tehran and other Iranian cities",
+   "originalHeadline": "Explosions rock Tehran and other Iranian cities",
+   "summary": "Oil price has risen in anticipation of a fresh US assault on Islamic republic",
+   "why": "Energy costs feed into household bills and the price of almost everything else.",
+   "topic": "energy",
+   "source": "Financial Times",
+   "link": "https://www.ft.com/content/35958543-a1cf-46c5-8b5b-dd7d15cee158",
+   "image": null,
+   "published": "2027-01-01T23:02:04.000Z"
+  },
+  {
    "headline": "The world in business for 2027",
    "originalHeadline": "The world in business for 2027",
    "summary": "Where power, profits and pressure points are likely to emerge across key sectors",
@@ -104,37 +126,15 @@
    "published": "2027-01-01T05:00:09.000Z"
   },
   {
-   "headline": "Trump to hit Canadian cars with 35% tariff in escalation of trade war",
-   "originalHeadline": "Trump to hit Canadian cars with 35% tariff in escalation of trade war",
-   "summary": "US president’s decision draws rebuke from Mark Carney and threatens to inflame affordability crisis",
-   "why": "Trade rules affect the price and availability of things we buy from abroad.",
-   "topic": "trade",
-   "source": "Financial Times",
-   "link": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063",
-   "image": null,
-   "published": "2027-01-01T03:19:36.000Z"
-  },
-  {
-   "headline": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-   "originalHeadline": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-   "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
-   "why": "When prices rise faster than pay, the money in your pocket buys less.",
-   "topic": "prices",
-   "source": "BBC News",
-   "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/b11e/live/8c8a9b50-053b-11f2-b462-6bbda1ac84cb.jpg",
-   "published": "2026-12-31T12:33:17.000Z"
-  },
-  {
-   "headline": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-   "originalHeadline": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-   "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+   "headline": "Trump raises US auto tariffs on Canada in trade war escalation",
+   "originalHeadline": "Trump raises US auto tariffs on Canada in trade war escalation",
+   "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
    "why": "Trade rules affect the price and availability of things we buy from abroad.",
    "topic": "trade",
    "source": "BBC News",
-   "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
-   "published": "2026-12-28T08:29:23.000Z"
+   "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
+   "published": "2027-01-01T04:10:27.000Z"
   }
  ],
  "data": {
